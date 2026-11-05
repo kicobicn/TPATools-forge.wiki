@@ -161,7 +161,7 @@ Key rules:
 | `/tpatools configs teleportdelaytime <seconds>` | ≥1 | OP2 | Teleport delay in seconds |
 | `/tpatools configs rtpcdtime <seconds>` | ≥0 | OP2 | RTP cooldown |
 | `/tpatools configs rtpscope <blocks>` | ≥0 | OP2 | RTP random radius |
-| `/tpatools configs needop <command> <true\|false>` | command = `tpa`/`home`/`grave`/`back`/`warp`/`rtp` | OP2 | Command-level OP toggle, see [8](#8-teleport-execution) |
+| `/tpatools configs needop <command> <true\|false>` | command = `tpa`/`home`/`grave`/`back`/`warp`/`rtp` | OP2 | Command-level OP toggle |
 
 > When the above `configs` subcommands are used without arguments, they open the corresponding settings menu (you can change values by clicking buttons).
 
