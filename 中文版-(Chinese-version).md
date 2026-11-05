@@ -161,7 +161,7 @@ TPATools 是一个**纯服务端**的 Minecraft 模组，把生存服常用的�
 | `/tpatools configs teleportdelaytime <秒>` | ≥1 | OP2 | 传送延迟秒数 |
 | `/tpatools configs rtpcdtime <秒>` | ≥0 | OP2 | RTP 冷却 |
 | `/tpatools configs rtpscope <格>` | ≥0 | OP2 | RTP 随机半径 |
-| `/tpatools configs needop <命令> <true\|false>` | 命令 = `tpa`/`home`/`grave`/`back`/`warp`/`rtp` | OP2 | 命令级 OP 开关，见 [8](#8-权限体系) |
+| `/tpatools configs needop <命令> <true\|false>` | 命令 = `tpa`/`home`/`grave`/`back`/`warp`/`rtp` | OP2 | 命令级 OP 开关。 |
 
 > 上述 `configs` 子命令**不带参数**时会弹出该项对应的设置菜单（可直接点按钮改）。
 
