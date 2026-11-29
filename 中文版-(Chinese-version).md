@@ -429,9 +429,9 @@ A：所有数据操作都在服务端主线程执行，天然串行；但 MySQL 
 <summary>任务列表 (更新于2026/11/3 12:00) </summary>
 
 - [x] 将1.2.2版本适配到fabric 1.21.x剩下的版本
-- [ ] 将1.2.2版本适配 neoforged 1.21.x
-- [ ] 将1.2.2版本适配 neoforged 26.1.x
-- [ ] 将1.2.2版本适配 neoforged 26.2,26.3
+- [x] 将1.2.2版本适配 neoforged 1.21.x
+- [x] 将1.2.2版本适配 neoforged 26.1.x
+- [x] 将1.2.2版本适配 neoforged 26.2,26.3
 - [ ] 添加`/homes`,`/delhome`,`/tpay`,`/tpan`等快捷代指指令（意在减少输入成本）
 - [ ] 为tpatools尝试适配检测 carpet 模组的假人并使其可以自动接取传送
 - [ ] 参考 [Simp-Warp-Tpa-Home-back](https://modrinth.com/mod/ziy-swthb) 模组并尝试加入以下功能
