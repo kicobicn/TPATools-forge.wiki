@@ -429,10 +429,10 @@ I will adopt all issues; your valuable suggestions are the source of my motivati
 <details>
 <summary>Task List (Updated on 2026/11/3 12:00)</summary>
 
-- [ ] Port version 1.2.2 to the remaining Fabric 1.21.x versions
-- [ ] Port version 1.2.2 to NeoForge 1.21.x
-- [ ] Port version 1.2.2 to NeoForge 26.1.x
-- [ ] Port version 1.2.2 to NeoForge 26.2, 26.3
+- [x] Port version 1.2.2 to the remaining Fabric 1.21.x versions
+- [x] Port version 1.2.2 to NeoForge 1.21.x
+- [x] Port version 1.2.2 to NeoForge 26.1.x
+- [x] Port version 1.2.2 to NeoForge 26.2, 26.3
 - [ ] Add shortcut alias commands such as `/homes`, `/delhome`, `/tpay`, `/tpan` (to reduce typing effort)
 - [ ] Try to detect Carpet mod fake players and make them automatically accept teleport requests
 - [ ] Refer to the [Simp-Warp-Tpa-Home-back](https://modrinth.com/mod/ziy-swthb) mod and try to add the following features
