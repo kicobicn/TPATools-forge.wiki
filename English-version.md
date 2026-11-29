@@ -427,7 +427,7 @@ I will adopt all issues; your valuable suggestions are the source of my motivati
 ## 14. Other
 
 <details>
-<summary>Task List (Updated on 2026/11/3 12:00)</summary>
+<summary>Task List (Updated on UTC+8 2026/11/29 17:30)</summary>
 
 - [x] Port version 1.2.2 to the remaining Fabric 1.21.x versions
 - [x] Port version 1.2.2 to NeoForge 1.21.x
